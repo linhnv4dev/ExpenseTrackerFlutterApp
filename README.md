@@ -30,12 +30,10 @@
 
 ### 1. Cài đặt dependencies
 ```bash
-Copy code
 flutter pub get
 ```
 ### 2. Chạy ứng dụng
 ```bash
-Copy code
 flutter run
 ```
 Hoặc build bản phát hành:
